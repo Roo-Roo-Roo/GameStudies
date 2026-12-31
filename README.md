@@ -2,8 +2,6 @@
 
 [English](20-game-mechanics.en.md) · [简体中文](让游戏变得有趣的20种机制.md)
 
-![Three of the 20 mechanics illustrated — jumping over spikes for coins, combining oil and fire, and racing your best run.](assets/game-mechanics-preview.png)
-
 How do you make a shortcut worth finding, a loss worth retrying, or a power-up worth remembering? Each of these 20 mechanics comes with a diagram, three implementation steps, an AI prompt, a game example, and a common pitfall.
 
 如何让玩家愿意寻找捷径、失败后再试一次，或记住一次短暂的强化？这里整理了 20 种游戏机制，每节都有示意图、三步实现方法、AI 提示词、游戏实例和常见误区。
@@ -32,6 +30,10 @@ How do you make a shortcut worth finding, a loss worth retrying, or a power-up w
 | 18 | [Tension and Release](20-game-mechanics.en.md#tension-and-release)<br>[紧张与释放](让游戏变得有趣的20种机制.md#紧张与释放tension-and-release) | Give players 20–30 quiet seconds after a big fight before raising the stakes.<br>大战后留出 20～30 秒喘息时间，再迎来更难的战斗。 |
 | 19 | [Tools That Open the World](20-game-mechanics.en.md#tools-that-open-the-world)<br>[打开世界的工具](让游戏变得有趣的20种机制.md#打开世界的工具tools-that-open-the-world) | Show an unreachable ledge early, then let players return with a grappling hook.<br>先让玩家看见够不到的高台，拿到抓钩后再回来探索。 |
 | 20 | [Systems That Collide](20-game-mechanics.en.md#systems-that-collide)<br>[系统碰撞](让游戏变得有趣的20种机制.md#系统碰撞systems-that-collide) | Burning grass creates an updraft that players can ride with a glider.<br>点燃草地会产生上升气流，玩家可以借它撑起滑翔伞升空。 |
+
+## Sample page / 示例页
+
+![Risk and Reward — a safe path offers one coin, while a faster route over spikes offers three.](assets/risk-and-reward.png)
 
 ## Free use / 自由使用
 
