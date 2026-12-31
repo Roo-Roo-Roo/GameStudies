@@ -2,6 +2,8 @@
 
 [English](20-game-mechanics.en.md) · [简体中文](让游戏变得有趣的20种机制.md)
 
+![Three of the 20 mechanics illustrated — jumping over spikes for coins, combining oil and fire, and racing your best run.](assets/game-mechanics-preview.png)
+
 How do you make a shortcut worth finding, a loss worth retrying, or a power-up worth remembering? Each of these 20 mechanics comes with a diagram, three implementation steps, an AI prompt, a game example, and a common pitfall.
 
 如何让玩家愿意寻找捷径、失败后再试一次，或记住一次短暂的强化？这里整理了 20 种游戏机制，每节都有示意图、三步实现方法、AI 提示词、游戏实例和常见误区。
